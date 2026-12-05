@@ -3,13 +3,14 @@ return {
         'sainnhe/gruvbox-material',
         name = 'gruvbox-material-hard',
         lazy = false,
-        priority = 1000,
+        priority = 1,
         config = function()
             vim.g.gruvbox_material_background = 'hard'
             vim.g.gruvbox_material_foreground = 'material'
             vim.g.gruvbox_material_enable_italic = 1
             vim.g.gruvbox_material_disable_italic_comment = 0
             vim.g.gruvbox_material_better_performance = 1
+            vim.opt.termguicolors = true
             vim.cmd 'colorscheme gruvbox-material'
         end,
     },
@@ -62,13 +63,22 @@ return {
             }
         end,
     },
+    -- {
+    --     'loctvl842/monokai-pro.nvim',
+    --     lazy = false,
+    --     priority = 1000,
+    --     config = function()
+    --         require('monokai-pro').setup()
+    --         vim.cmd.colorscheme 'monokai-pro-octagon'
+    --     end,
+    -- },
     {
-        'loctvl842/monokai-pro.nvim',
+        'savq/melange-nvim',
         lazy = false,
-        priority = 1,
+        priority = 1000,
         config = function()
-            require('monokai-pro').setup()
-            vim.cmd.colorscheme 'monokai-pro-octagon'
+            vim.opt.termguicolors = true
+            vim.cmd.colorscheme 'melange'
         end,
     },
 }
